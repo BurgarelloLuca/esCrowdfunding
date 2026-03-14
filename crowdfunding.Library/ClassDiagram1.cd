@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="crowdfunding.Library.DonateFor">
+    <Position X="3.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAACAAAAAAAKAAAAAAAAAAAAAAAAAgAAAACAAA=</HashCode>
+      <FileName>DonateFor.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Donatori" />
+      <Property Name="Onlus" />
+      <Property Name="Progetti" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="crowdfunding.Library.Onlus">
+    <Position X="1" Y="2" Width="1.5" />
+    <AssociationLine Name="Progetti" Type="crowdfunding.Library.Progetto" ManuallyRouted="true">
+      <Path>
+        <Point X="2.5" Y="3.249" />
+        <Point X="3.75" Y="3.249" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>ABAAAAABCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Onlus.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Progetti" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="crowdfunding.Library.Progetto">
+    <Position X="3.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAAAgAgEAAAgAAAAAACAAAAIAAAEEAQAAAA=</HashCode>
+      <FileName>Progetto.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Donazioni" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="crowdfunding.Library.Donatore">
+    <Position X="6.25" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAACAAAAAAAAAABAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Donatore.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Donazioni" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="crowdfunding.Library.Donazione">
+    <Position X="6.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAAAAAAAAAAAEIAAAAAAAAAABAAAAAAAAAAAAA=</HashCode>
+      <FileName>Donazione.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Donatore" />
+      <Property Name="Progetto" />
+    </ShowAsAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
